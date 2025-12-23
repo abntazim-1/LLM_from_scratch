@@ -1,0 +1,88 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# =========================
+# Virtual Environments
+# =========================
+venv/
+.venv/
+env/
+.env/
+
+
+
+# =========================
+# Data & Datasets
+# =========================
+data/
+datasets/
+*.jsonl
+*.txt
+*.csv
+*.tsv
+*.parquet
+
+# =========================
+# Model Artifacts
+# =========================
+checkpoints/
+models/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# =========================
+# Tokenizers
+# =========================
+tokenizer/*.model
+tokenizer/*.vocab
+
+# =========================
+# Logs & Experiment Tracking
+# =========================
+logs/
+runs/
+wandb/
+tensorboard/
+
+# =========================
+# Config Overrides
+# =========================
+*.local.yaml
+*.local.yml
+
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# =========================
+# Profiling & Debug
+# =========================
+*.log
+*.out
+*.err
+.cache/
+
+# =========================
+# Build & Distribution
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Misc
+# =========================
+nohup.out
